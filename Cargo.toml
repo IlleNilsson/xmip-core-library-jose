@@ -1,11 +1,11 @@
 [package]
 name = "xmip-core-library-jose"
-version = "0.1.0"
-edition = "2024"
-license = "AGPL-3.0-or-later"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
 repository = "https://github.com/IlleNilsson/xmip-core-library-jose"
 description = "JOSE, one copy: base64url as JOSE writes it, the JSON Web Signature (RFC 7515) read compact or flattened and signed, the JSON Web Token (RFC 7519) and its registered claims, and the JSON Web Key (RFC 7517) a signature is verified with."
-publish = false
+publish.workspace = true
 
 [lib]
 path = "src/lib.rs"
@@ -40,22 +40,5 @@ key = ["dep:aws-lc-rs", "dep:tls"]
 # turns a feature on for the tests and for nothing else.
 xmip-core-library-jose = { path = ".", features = ["key"] }
 
-[lints.rust]
-# forbid, not deny: a module has no business writing unsafe. The one exception
-# in the estate is xmip-core-abi, which holds the extern "C" vtable over
-# include/xmip_module.h and lowers this to deny with a reason at the call site.
-unsafe_code = "forbid"
-
-[lints.clippy]
-# Warned, never denied. doc/governance/rust-style.md section 3: a function
-# length gate was tried in this estate's PowerShell and produced a sixteen-entry
-# waiver list while catching nothing. The number worth reading is branches, and
-# clippy prints both.
-too_many_lines = "warn"
-
-# The ones that catch real defects rather than taste.
-pedantic = { level = "warn", priority = -1 }
-missing_errors_doc = "warn"
-missing_panics_doc = "warn"
-unwrap_used = "warn"
-expect_used = "allow"
+[lints]
+workspace = true
