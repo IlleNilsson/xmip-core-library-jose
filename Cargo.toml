@@ -14,7 +14,7 @@ path = "src/lib.rs"
 # The estate's encoding primitives: base64url, which every JOSE part is
 # written in, SHA-256 for a key's thumbprint, and the HMAC an HS256 key
 # checks a signature with, in constant time.
-codec = { package = "xmip-core-library-codec", git = "https://github.com/IlleNilsson/xmip-core-library-codec", branch = "main" }
+codec = { workspace = true }
 # A header, a claims set, a JWK and a flattened JWS are JSON, read as every
 # JSON reader in the estate reads it; serde for the reader that refuses a
 # member named twice.
@@ -27,7 +27,7 @@ serde_json = "1"
 aws-lc-rs = { version = "1.18", features = ["prebuilt-nasm"], optional = true }
 # The estate's one certificate reader: the P-256 point a public key's PEM
 # holds (`tls::certificate::point_of`).
-tls = { package = "xmip-core-library-tls", git = "https://github.com/IlleNilsson/xmip-core-library-tls", branch = "main", optional = true }
+tls = { workspace = true, optional = true }
 
 [features]
 # The keys a signature is verified with and a JWK describes (`jwk`). Off
