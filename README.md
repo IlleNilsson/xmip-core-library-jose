@@ -41,4 +41,4 @@ ES256 (ADR-0050, amendment 2026-11-16).
 ## Verification
 
 The included workflow is manual-only and calls the versioned shared workflow at
-`IlleNilsson/.github@v1`.
+`xmip-io/.github@v1`.

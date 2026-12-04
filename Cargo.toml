@@ -3,7 +3,7 @@ name = "xmip-core-library-jose"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-repository = "https://github.com/IlleNilsson/xmip-core-library-jose"
+repository = "https://github.com/xmip-io/xmip-core-library-jose"
 description = "JOSE, one copy: base64url as JOSE writes it, the JSON Web Signature (RFC 7515) read compact or flattened and signed, the JSON Web Token (RFC 7519) and its registered claims, and the JSON Web Key (RFC 7517) a signature is verified with."
 publish.workspace = true
 
